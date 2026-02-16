@@ -1,0 +1,11 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<h3>Add Habit</h3>
+<form method="POST">
+  <input type="text" name="name" class="form-control mb-2" placeholder="Habit Name" required>
+  <textarea name="description" class="form-control mb-2" placeholder="Description"></textarea>
+  <button class="btn btn-success">Save</button>
+</form>
+
+{% endblock %}

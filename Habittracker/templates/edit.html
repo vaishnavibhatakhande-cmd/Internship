@@ -1,0 +1,11 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<h3>Edit Habit</h3>
+<form method="POST">
+  <input type="text" name="name" value="{{ habit[1] }}" class="form-control mb-2" required>
+  <textarea name="description" class="form-control mb-2">{{ habit[2] }}</textarea>
+  <button class="btn btn-primary">Update</button>
+</form>
+
+{% endblock %}
