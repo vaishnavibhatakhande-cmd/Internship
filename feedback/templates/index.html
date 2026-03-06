@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Student Feedback</title>
+
+<style>
+
+/* Page Style */
+body{
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #4facfe, #00f2fe);
+    margin:0;
+    padding:0;
+    text-align:center;
+}
+
+/* Heading */
+h1{
+    color:white;
+    margin-top:40px;
+}
+
+/* Form Box */
+form{
+    background:white;
+    width:350px;
+    margin:30px auto;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* Labels */
+label{
+    display:block;
+    text-align:left;
+    margin-top:15px;
+    font-weight:bold;
+}
+
+/* Input Fields */
+input, textarea{
+    width:100%;
+    padding:10px;
+    margin-top:5px;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+/* Submit Button */
+button{
+    width:100%;
+    padding:10px;
+    margin-top:20px;
+    background:#4facfe;
+    color:white;
+    border:none;
+    border-radius:5px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+/* Hover Effect */
+button:hover{
+    background:#00c6ff;
+}
+
+/* Link */
+a{
+    display:inline-block;
+    margin-top:20px;
+    color:white;
+    font-weight:bold;
+    text-decoration:none;
+}
+
+a:hover{
+    text-decoration:underline;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>Student Feedback Form</h1>
+
+<form action="/submit" method="POST">
+
+<label>Name</label>
+<input type="text" name="name" required>
+
+<label>Feedback</label>
+<textarea name="message" required></textarea>
+
+<button type="submit">Submit</button>
+
+</form>
+
+<a href="/feedbacks">View Feedback</a>
+
+</body>
+</html>
